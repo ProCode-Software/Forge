@@ -1,0 +1,17 @@
+{
+    "name": "Forge-serve",
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "$path": "."
+        },
+        "StarterGui": {
+            "Forge-Test": {
+                "$className": "ScreenGui",
+                "Scripts": {
+                    "$path": "demo"
+                }
+            }
+        }
+    }
+}
